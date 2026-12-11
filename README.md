@@ -22,7 +22,8 @@ and Excel files straight from their live Mirror account.
 
 ## Getting started
 1. Add the plugin, then connect **Mirror ERP** on the plugin's Connectors tab.
-2. Sign in with your own Mirror login.
+   In Claude Code: `/plugin install mirror-erp --marketplace PaniPuri-Soft-Limited/claude-plugins`
+2. Sign in with your own Mirror login. Tick "Save my questions" only if you want to help improve answers.
 3. Ask, for example: "Loberon ke open orders ka production status batao" or `/mirror-erp:bom RET 4109`.
 
 If your login has several Mirror companies, name the company in your question.
@@ -35,10 +36,14 @@ applies it only after you confirm. Nothing is saved in Mirror without that confi
 - The plugin sends your questions and the filters Claude chooses to the Mirror ERP server at
   `mcp.panipurisoft.in`, run by Panipurisoft. The server reads your Mirror data with your own login and
   returns the rows to Claude. Nothing is sent anywhere else.
-- The server keeps an audit log of each call (user, question, entry used, time) to support and improve the
-  service. Excel files are deleted after 24 hours; photo links expire within 7 days.
+- The server keeps an audit log of each call (user, entry used, rows, time) for security and support.
+- **Your questions are saved only if you choose it:** tick "Save my questions to help Panipurisoft improve
+  answers" when you sign in. Saved questions are kept for 90 days. To change your choice, disconnect Mirror
+  in Claude and connect again. If you connected before 11 December 2026, saving is on for your login until
+  you sign in again without ticking it.
+- Excel files are deleted after 24 hours; photo links expire within 7 days.
 - The plugin runs no scripts or programs on your computer.
 - Privacy policy: https://mcp.panipurisoft.in/MirrorMCPServer/privacy.html · Help: https://mcp.panipurisoft.in/MirrorMCPServer/help.html
 
 ## Support
-parth@panipurisoft.in
+praveen@panipurisoft.com
