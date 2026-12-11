@@ -39,8 +39,7 @@ applies it only after you confirm. Nothing is saved in Mirror without that confi
 - The server keeps an audit log of each call (user, entry used, rows, time) for security and support.
 - **Your questions are saved only if you choose it:** tick "Save my questions to help Panipurisoft improve
   answers" when you sign in. Saved questions are kept for 90 days. To change your choice, disconnect Mirror
-  in Claude and connect again. If you connected before 11 December 2026, saving is on for your login until
-  you sign in again without ticking it.
+  in Claude and connect again.
 - Excel files are deleted after 24 hours; photo links expire within 7 days.
 - The plugin runs no scripts or programs on your computer.
 - Privacy policy: https://mcp.panipurisoft.in/MirrorMCPServer/privacy.html · Help: https://mcp.panipurisoft.in/MirrorMCPServer/help.html

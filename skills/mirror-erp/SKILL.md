@@ -6,7 +6,7 @@ description: How to answer questions about a company's Mirror ERP data (sales/pu
 # Answering Mirror ERP questions
 
 ## Always
-1. Call `find_mirror_data` with the user's question **unchanged**, then `run_mirror_data` with the best entry.
+1. Call `find_mirror_data` with what the user wants to know, then `run_mirror_data` with the best entry.
 2. Filter by **ids, not names**: turn a customer, supplier, product or SO/PO/WO number into its id with the
    lookup entry named in the filter's `idFrom`, then filter by that id.
 3. If a lookup answers `notFound`, say that name does not exist and show the names that do. Do not ask again.
